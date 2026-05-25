@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fresh Catch Seafood Restaurant — An immersive coastal dining experience where the ocean meets artistry." />
+  <title>Fresh Catch Seafood Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-loader" aria-hidden="true">
+    <span class="loader-brand">Fresh Catch</span>
+    <span class="loader-bar"></span>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner container">
+      <a href="#hero" class="logo" aria-label="Fresh Catch home">
+        <span class="logo-mark">FC</span>
+        <span class="logo-text">Fresh Catch</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#experience">Experience</a>
+        <a href="#menu">Menu</a>
+        <a href="#story">Our Story</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#reserve" class="nav-cta">Reserve</a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="#experience">Experience</a>
+        <a href="#menu">Menu</a>
+        <a href="#story">Our Story</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a href="#reserve" class="mobile-cta">Reserve a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-media parallax-layer" data-speed="0.45" aria-hidden="true">
+        <div class="hero-bg-image">
+          <img
+            src="assets/img/ocean-bg.jpg"
+            alt=""
+            width="1920"
+            height="1080"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+      </div>
+      <div class="hero-overlay" aria-hidden="true">
+        <span class="hero-gradient hero-gradient--top"></span>
+        <span class="hero-gradient hero-gradient--vignette"></span>
+        <span class="hero-gradient hero-gradient--center"></span>
+        <span class="hero-gradient hero-gradient--bottom"></span>
+        <span class="hero-gradient hero-gradient--teal"></span>
+      </div>
+      <div class="hero-content container">
+        <p class="hero-eyebrow reveal">Monterey Bay · Est. 2012</p>
+        <h1 class="hero-title reveal" data-delay="100">
+          Where the <em>Ocean</em><br />Meets Artistry
+        </h1>
+        <p class="hero-sub reveal" data-delay="200">
+          Premium seafood, caught at dawn, served by candlelight.
+          An immersive coastal dining experience unlike any other.
+        </p>
+        <div class="hero-actions reveal" data-delay="300">
+          <a href="#reserve" class="btn btn-primary">Reserve Your Table</a>
+          <a href="#menu" class="btn btn-ghost">Explore the Menu</a>
+        </div>
+      </div>
+      <a href="#menu" class="scroll-hint" aria-label="Scroll to menu">
+        <span>Discover</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </section>
+
+    <!-- Signature Dishes -->
+    <section class="section dishes" id="menu">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">The Menu</span>
+          <h2 class="section-title">Signature Seafood</h2>
+          <p class="section-desc">Each plate tells the story of the tide — sourced at dawn, composed with reverence.</p>
+        </header>
+        <div class="dishes-grid">
+          <article class="dish-card reveal">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&q=80" alt="Atlantic Butter Lobster" loading="lazy" width="800" height="600" />
+              <span class="dish-tag">Signature</span>
+            </div>
+            <div class="dish-body">
+              <h3>Atlantic Butter Lobster</h3>
+              <p>Whole Maine lobster, clarified butter, charred lemon, and coastal herbs.</p>
+              <div class="dish-footer">
+                <span class="dish-price">$68</span>
+                <span class="dish-line"></span>
+              </div>
+            </div>
+          </article>
+          <article class="dish-card reveal" data-delay="80">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1626200419199-391ae4be7e7e?w=800&q=80" alt="Seared Dayboat Scallops" loading="lazy" width="800" height="600" />
+              <span class="dish-tag">Chef's Pick</span>
+            </div>
+            <div class="dish-body">
+              <h3>Seared Dayboat Scallops</h3>
+              <p>Hand-dived scallops, cauliflower velouté, golden caviar, and micro greens.</p>
+              <div class="dish-footer">
+                <span class="dish-price">$52</span>
+                <span class="dish-line"></span>
+              </div>
+            </div>
+          </article>
+          <article class="dish-card reveal" data-delay="160">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800&q=80" alt="Wild King Salmon" loading="lazy" width="800" height="600" />
+              <span class="dish-tag">Seasonal</span>
+            </div>
+            <div class="dish-body">
+              <h3>Wild King Salmon</h3>
+              <p>Copper River fillet, miso glaze, forbidden rice, and pickled fennel.</p>
+              <div class="dish-footer">
+                <span class="dish-price">$48</span>
+                <span class="dish-line"></span>
+              </div>
+            </div>
+          </article>
+          <article class="dish-card reveal" data-delay="240">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1599084993091-d761745bc7e2?w=800&q=80" alt="Oyster Tower" loading="lazy" width="800" height="600" />
+              <span class="dish-tag">Raw Bar</span>
+            </div>
+            <div class="dish-body">
+              <h3>Oyster Tower</h3>
+              <p>Two dozen rotating selections, mignonette trio, and champagne pearls.</p>
+              <div class="dish-footer">
+                <span class="dish-price">$95</span>
+                <span class="dish-line"></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Freshness Story -->
+    <section class="section story" id="story">
+      <div class="story-grid container">
+        <div class="story-visual reveal">
+          <div class="story-image-wrap parallax-layer" data-speed="0.2">
+            <img src="https://images.unsplash.com/photo-1544943910-04c54e739fe7?w=900&q=80" alt="Fresh catch from the ocean" loading="lazy" width="900" height="1100" />
+          </div>
+          <div class="story-accent" aria-hidden="true"></div>
+        </div>
+        <div class="story-content">
+          <span class="section-label reveal">Our Promise</span>
+          <h2 class="section-title reveal" data-delay="60">From Tide to Table<br /><em>Within Hours</em></h2>
+          <p class="story-text reveal" data-delay="120">
+            At Fresh Catch, freshness isn't a marketing word — it's our covenant with the sea.
+            Our fleet departs before sunrise. By evening service, your plate carries the salt
+            of the Pacific still clinging to its edges.
+          </p>
+          <ul class="story-stats reveal" data-delay="180">
+            <li>
+              <span class="stat-num">4:00</span>
+              <span class="stat-label">AM dock arrival</span>
+            </li>
+            <li>
+              <span class="stat-num">12</span>
+              <span class="stat-label">Local fishermen</span>
+            </li>
+            <li>
+              <span class="stat-num">0</span>
+              <span class="stat-label">Frozen. Ever.</span>
+            </li>
+          </ul>
+          <a href="#specials" class="btn btn-outline reveal" data-delay="240">Meet the Chef</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chef Specials -->
+    <section class="section specials" id="specials">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">Chef's Table</span>
+          <h2 class="section-title">Tonight's Specials</h2>
+          <p class="section-desc">Curated experiences for those who seek the extraordinary.</p>
+        </header>
+        <div class="specials-grid">
+          <article class="special-card reveal">
+            <div class="special-image">
+              <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80" alt="Coastal Tasting Menu" loading="lazy" width="900" height="600" />
+            </div>
+            <div class="special-body">
+              <span class="special-meta">7 courses</span>
+              <h3>Coastal Tasting Menu</h3>
+              <p>A journey from tide pool to flame — curated nightly by Executive Chef Marcus Hale.</p>
+              <span class="special-price">$145 <small>per guest</small></span>
+            </div>
+          </article>
+          <article class="special-card reveal" data-delay="120">
+            <div class="special-image">
+              <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=80" alt="The Captain's Table" loading="lazy" width="900" height="600" />
+            </div>
+            <div class="special-body">
+              <span class="special-meta">Private dining</span>
+              <h3>The Captain's Table</h3>
+              <p>An intimate eight-seat experience overlooking the harbor with bespoke wine pairings.</p>
+              <span class="special-price">By inquiry</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dining Experience -->
+    <section class="section experience" id="experience">
+      <div class="experience-bg parallax-layer" data-speed="0.15" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1574484944009-0bf299458b6e?w=1920&q=80" alt="" loading="lazy" width="1920" height="1080" />
+      </div>
+      <div class="experience-overlay" aria-hidden="true"></div>
+      <div class="container experience-inner">
+        <header class="section-header reveal">
+          <span class="section-label section-label--light">The Experience</span>
+          <h2 class="section-title section-title--light">Dine Above the Harbor</h2>
+        </header>
+        <div class="experience-grid">
+          <div class="exp-card reveal">
+            <span class="exp-icon" aria-hidden="true">01</span>
+            <h3>Harbor Views</h3>
+            <p>Floor-to-ceiling glass overlooking the marina at golden hour.</p>
+          </div>
+          <div class="exp-card reveal" data-delay="80">
+            <span class="exp-icon" aria-hidden="true">02</span>
+            <h3>Live Raw Bar</h3>
+            <p>Oysters shucked to order while sommeliers pour coastal wines.</p>
+          </div>
+          <div class="exp-card reveal" data-delay="160">
+            <span class="exp-icon" aria-hidden="true">03</span>
+            <h3>Open Kitchen</h3>
+            <p>Watch flames kiss the catch — theatre and craft in harmony.</p>
+          </div>
+          <div class="exp-card reveal" data-delay="240">
+            <span class="exp-icon" aria-hidden="true">04</span>
+            <h3>Private Cove</h3>
+            <p>Secluded alcoves for celebrations, proposals, and quiet reverie.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">Visual Journey</span>
+          <h2 class="section-title">Gallery</h2>
+        </header>
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item--tall reveal">
+            <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=600&q=80" alt="Fresh oysters on ice" loading="lazy" width="600" height="800" />
+          </figure>
+          <figure class="gallery-item gallery-item--wide reveal" data-delay="60">
+            <img src="https://images.unsplash.com/photo-1544943910-04c54e739fe7?w=800&q=80" alt="Grilled whole fish" loading="lazy" width="800" height="500" />
+          </figure>
+          <figure class="gallery-item reveal" data-delay="120">
+            <img src="https://images.unsplash.com/photo-1565680018434-b698d759b0a1?w=600&q=80" alt="Elegant seafood plating" loading="lazy" width="600" height="600" />
+          </figure>
+          <figure class="gallery-item reveal" data-delay="180">
+            <img src="https://images.unsplash.com/photo-1574484944009-0bf299458b6e?w=600&q=80" alt="Fine dining table setting" loading="lazy" width="600" height="600" />
+          </figure>
+          <figure class="gallery-item gallery-item--wide reveal" data-delay="60">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&q=80" alt="Lobster preparation" loading="lazy" width="800" height="500" />
+          </figure>
+          <figure class="gallery-item gallery-item--tall reveal" data-delay="120">
+            <img src="https://images.unsplash.com/photo-1519708227412-c8eb9a32f4c0?w=600&q=80" alt="Ocean sunset dining" loading="lazy" width="600" height="800" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">Guest Voices</span>
+          <h2 class="section-title">What They Say</h2>
+        </header>
+        <div class="testimonials-track" id="testimonials-track">
+          <blockquote class="testimonial is-active">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"Every bite felt like a love letter to the Pacific. The scallops alone are worth the drive from San Francisco."</p>
+            <footer>
+              <cite>Elena Vasquez</cite>
+              <span>Food &amp; Wine Editor</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"Dim lighting, the sound of waves, and seafood so fresh it practically glistens. This is coastal luxury redefined."</p>
+            <footer>
+              <cite>James Whitfield</cite>
+              <span>Michelin Guide Contributor</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"We celebrated our anniversary at the Captain's Table. It wasn't dinner — it was theatre, memory, and perfection."</p>
+            <footer>
+              <cite>Sarah &amp; Michael Chen</cite>
+              <span>Guests since 2019</span>
+            </footer>
+          </blockquote>
+        </div>
+        <div class="testimonial-nav reveal" aria-label="Testimonial navigation">
+          <button type="button" class="t-nav-btn" data-dir="prev" aria-label="Previous testimonial">←</button>
+          <div class="t-dots" id="t-dots">
+            <button type="button" class="t-dot is-active" aria-label="Testimonial 1" data-index="0"></button>
+            <button type="button" class="t-dot" aria-label="Testimonial 2" data-index="1"></button>
+            <button type="button" class="t-dot" aria-label="Testimonial 3" data-index="2"></button>
+          </div>
+          <button type="button" class="t-nav-btn" data-dir="next" aria-label="Next testimonial">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation CTA -->
+    <section class="section reserve" id="reserve">
+      <div class="reserve-bg parallax-layer" data-speed="0.12" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=1920&q=80" alt="" loading="lazy" width="1920" height="1080" />
+      </div>
+      <div class="reserve-overlay" aria-hidden="true"></div>
+      <div class="container reserve-inner reveal">
+        <span class="section-label section-label--light">Reservations</span>
+        <h2 class="section-title section-title--light">Your Table Awaits</h2>
+        <p class="reserve-text">Join us for an evening where the Pacific whispers and every course is a revelation.</p>
+        <form class="reserve-form" id="reserve-form" novalidate>
+          <div class="form-row">
+            <label class="sr-only" for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Full name" required autocomplete="name" />
+            <label class="sr-only" for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Email address" required autocomplete="email" />
+          </div>
+          <div class="form-row">
+            <label class="sr-only" for="date">Date</label>
+            <input type="date" id="date" name="date" required />
+            <label class="sr-only" for="guests">Guests</label>
+            <select id="guests" name="guests" required>
+              <option value="" disabled selected>Guests</option>
+              <option value="2">2 guests</option>
+              <option value="3">3 guests</option>
+              <option value="4">4 guests</option>
+              <option value="5">5 guests</option>
+              <option value="6">6+ guests</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Request Reservation</button>
+          <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="logo logo--footer">
+          <span class="logo-mark">FC</span>
+          <span class="logo-text">Fresh Catch</span>
+        </a>
+        <p>An immersive coastal dining experience where the ocean meets artistry.</p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">IG</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">FB</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <address>
+          42 Harbor View Boulevard<br />
+          Monterey Bay, CA 93940
+        </address>
+        <a href="tel:+15552847392">+1 (555) 284-7392</a>
+        <a href="mailto:reservations@freshcatchseafood.com">reservations@freshcatchseafood.com</a>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <ul class="hours-list">
+          <li><span>Tue – Thu</span><span>5 – 10 PM</span></li>
+          <li><span>Fri – Sat</span><span>5 – 11 PM</span></li>
+          <li><span>Sunday</span><span>4 – 9 PM</span></li>
+          <li><span>Monday</span><span>Closed</span></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#menu">Menu</a>
+          <a href="#story">Our Story</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#reserve">Reservations</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; <span id="year"></span> Fresh Catch Seafood Restaurant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
